@@ -1,0 +1,436 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "mi asistente",
+      "intents": [
+        {
+          "name": "PreguntaGeneralIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "dime {pregunta}",
+            "pregunta {pregunta}",
+            "pregúntale {pregunta}",
+            "quiero saber {pregunta}",
+            "explícame {pregunta}",
+            "cuéntame {pregunta}",
+            "háblame de {pregunta}",
+            "oye {pregunta}",
+            "ayúdame con {pregunta}",
+            "necesito {pregunta}",
+            "busca {pregunta}",
+            "dame {pregunta}",
+            "tengo una pregunta {pregunta}",
+            "otra pregunta {pregunta}",
+            "y {pregunta}",
+            "ahora {pregunta}",
+            "escribe {pregunta}",
+            "recomiéndame {pregunta}",
+            "traduce {pregunta}",
+            "resume {pregunta}",
+            "sabes {pregunta}",
+            "puedes {pregunta}",
+            "me puedes decir {pregunta}",
+            "podrías {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaLibreIntent",
+          "slots": [
+            {
+              "name": "texto",
+              "type": "TEXTO_LIBRE"
+            }
+          ],
+          "samples": [
+            "{texto}"
+          ]
+        },
+        {
+          "name": "PreguntaQueIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "qué {pregunta}",
+            "que {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaComoIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "cómo {pregunta}",
+            "como {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaCualIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "cuál {pregunta}",
+            "cual {pregunta}",
+            "cuáles {pregunta}",
+            "cuales {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaQuienIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "quién {pregunta}",
+            "quien {pregunta}",
+            "quiénes {pregunta}",
+            "quienes {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaDondeIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "dónde {pregunta}",
+            "donde {pregunta}",
+            "en dónde {pregunta}",
+            "a dónde {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaCuandoIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "cuándo {pregunta}",
+            "cuando {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaPorQueIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "por qué {pregunta}",
+            "por que {pregunta}",
+            "porque {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaCuantoIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "cuánto {pregunta}",
+            "cuanto {pregunta}",
+            "cuánta {pregunta}",
+            "cuántos {pregunta}",
+            "cuantos {pregunta}",
+            "cuántas {pregunta}"
+          ]
+        },
+        {
+          "name": "PreguntaEsIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "es {pregunta}"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "adiós",
+            "gracias eso es todo",
+            "eso es todo",
+            "ya terminé",
+            "hasta luego"
+          ]
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "TEXTO_LIBRE",
+          "values": [
+            {
+              "name": {
+                "value": "dime un chiste"
+              }
+            },
+            {
+              "name": {
+                "value": "cuéntame un chiste"
+              }
+            },
+            {
+              "name": {
+                "value": "explícame la fotosíntesis"
+              }
+            },
+            {
+              "name": {
+                "value": "recomiéndame una película"
+              }
+            },
+            {
+              "name": {
+                "value": "dame una receta con huevo"
+              }
+            },
+            {
+              "name": {
+                "value": "dime una receta fácil con pollo"
+              }
+            },
+            {
+              "name": {
+                "value": "qué hora es en Japón"
+              }
+            },
+            {
+              "name": {
+                "value": "la capital de Francia"
+              }
+            },
+            {
+              "name": {
+                "value": "traduce buenos días al inglés"
+              }
+            },
+            {
+              "name": {
+                "value": "cuántos kilómetros hay de la tierra a la luna"
+              }
+            },
+            {
+              "name": {
+                "value": "quién ganó el mundial de dos mil diez"
+              }
+            },
+            {
+              "name": {
+                "value": "háblame de los dinosaurios"
+              }
+            },
+            {
+              "name": {
+                "value": "ayúdame a escribir un mensaje de cumpleaños"
+              }
+            },
+            {
+              "name": {
+                "value": "escribe un poema corto sobre el mar"
+              }
+            },
+            {
+              "name": {
+                "value": "resume la historia de México"
+              }
+            },
+            {
+              "name": {
+                "value": "cómo se dice gato en francés"
+              }
+            },
+            {
+              "name": {
+                "value": "por qué el cielo es azul"
+              }
+            },
+            {
+              "name": {
+                "value": "necesito ideas para la cena"
+              }
+            },
+            {
+              "name": {
+                "value": "cuál es el animal más rápido"
+              }
+            },
+            {
+              "name": {
+                "value": "convierte cien dólares a pesos"
+              }
+            },
+            {
+              "name": {
+                "value": "inventa un cuento para dormir"
+              }
+            },
+            {
+              "name": {
+                "value": "sabes qué es la inteligencia artificial"
+              }
+            },
+            {
+              "name": {
+                "value": "dime algo interesante"
+              }
+            },
+            {
+              "name": {
+                "value": "hola"
+              }
+            },
+            {
+              "name": {
+                "value": "gracias"
+              }
+            },
+            {
+              "name": {
+                "value": "chiste"
+              }
+            },
+            {
+              "name": {
+                "value": "fotosíntesis"
+              }
+            },
+            {
+              "name": {
+                "value": "el significado de la vida"
+              }
+            },
+            {
+              "name": {
+                "value": "qué me recomiendas ver hoy"
+              }
+            },
+            {
+              "name": {
+                "value": "cuánto es quince por ocho"
+              }
+            },
+            {
+              "name": {
+                "value": "qué puedo hacer este fin de semana"
+              }
+            },
+            {
+              "name": {
+                "value": "dame tres consejos para dormir mejor"
+              }
+            },
+            {
+              "name": {
+                "value": "quién fue Benito Juárez"
+              }
+            },
+            {
+              "name": {
+                "value": "explica la teoría de la relatividad de forma sencilla"
+              }
+            },
+            {
+              "name": {
+                "value": "cómo quito una mancha de café de la ropa"
+              }
+            },
+            {
+              "name": {
+                "value": "dónde queda Australia"
+              }
+            },
+            {
+              "name": {
+                "value": "cuándo fue la revolución mexicana"
+              }
+            },
+            {
+              "name": {
+                "value": "es bueno tomar café en la noche"
+              }
+            },
+            {
+              "name": {
+                "value": "busca sinónimos de feliz"
+              }
+            },
+            {
+              "name": {
+                "value": "tengo dolor de cabeza qué puedo hacer"
+              }
+            },
+            {
+              "name": {
+                "value": "dame una frase motivadora"
+              }
+            },
+            {
+              "name": {
+                "value": "y en Francia"
+              }
+            },
+            {
+              "name": {
+                "value": "y por qué"
+              }
+            },
+            {
+              "name": {
+                "value": "otra"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

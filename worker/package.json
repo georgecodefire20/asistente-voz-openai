@@ -1,0 +1,15 @@
+{
+  "name": "mi-asistente-alexa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skill de Alexa en Cloudflare Workers que responde con OpenAI",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "logs": "wrangler tail",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
