@@ -1,4 +1,4 @@
-# Mi asistente: ChatGPT en tu Alexa
+# Mi asistente: skill de voz para Alexa con OpenAI
 
 Skill de Alexa en español (México): le preguntas cualquier cosa a tu Echo y te responde con voz usando un modelo de OpenAI. El servidor corre en Cloudflare Workers y usa **tu propia clave** de OpenAI.
 
